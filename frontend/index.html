@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Journal App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>My Digital Journal 📖</h1>
+        <p>Write your thoughts, memories and daily experiences.</p>
+
+        <h2>Write a New Entry</h2>
+
+        <input
+            type="text"
+            id="title"
+            placeholder="Enter journal title"
+        >
+
+        <textarea
+            id="content"
+            placeholder="Write your thoughts here..."
+        ></textarea>
+
+        <button onclick="saveEntry()">Save Entry</button>
+
+        <h2>My Journal Entries</h2>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search journal entries..."
+            oninput="searchEntries()"
+        >
+
+        <div id="entries"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
